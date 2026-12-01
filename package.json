@@ -5,14 +5,16 @@
     "apps/*",
     "packages/*"
   ],
+  "type": "module",
   "scripts": {
     "build": "turbo run build",
     "dev": "turbo run dev",
     "lint": "oxlint",
     "lint:fix": "oxlint --fix",
-    "format": "oxfmt",
-    "format:check": "oxfmt --check",
-    "check-types": "turbo run check-types"
+    "fmt": "oxfmt",
+    "fmt:check": "oxfmt --check",
+    "check-types": "turbo run check-types",
+    "fullcheck": "turbo run lint check-types"
   },
   "devDependencies": {
     "oxfmt": "latest",
