@@ -7,9 +7,17 @@
     "dev": "bun run --watch src/index.ts",
     "build": "bun build src/index.ts --outdir dist --target bun",
     "check-types": "tsc --noEmit",
-    "test": "bun test"
+    "test": "bun test",
+    "lint": "oxlint",
+    "db:generate": "bunx --bun drizzle-kit generate",
+    "db:migrate": "bunx --bun drizzle-kit migrate",
+    "db:push": "bunx --bun drizzle-kit push",
+    "db:studio": "bunx --bun drizzle-kit studio"
   },
   "dependencies": {
+    "better-auth": "^1.7.29",
+    "drizzle-kit": "^0.31.11",
+    "drizzle-orm": "^0.45.4",
     "elysia": "latest"
   },
   "devDependencies": {
