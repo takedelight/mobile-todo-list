@@ -3,6 +3,7 @@
   "version": "0.0.0",
   "private": true,
   "exports": {
-    "./bun.json": "./bun.json"
+    "./bun.json": "./bun.json",
+    "./mobile.json": "./mobile.json"
   }
 }

@@ -24,6 +24,7 @@
     "elysia": "latest"
   },
   "devDependencies": {
+    "@packages/oxlint": "workspace:*",
     "@packages/typescript-config": "workspace:*",
     "@types/bun": "latest"
   }

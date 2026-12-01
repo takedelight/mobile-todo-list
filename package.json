@@ -17,10 +17,10 @@
     "fullcheck": "turbo run lint check-types"
   },
   "devDependencies": {
-    "oxfmt": "latest",
-    "oxlint": "latest",
+    "oxfmt": "0.81.0",
+    "oxlint": "1.96.0",
     "turbo": "^2.11.13",
-    "typescript": "7.0.2"
+    "typescript": "6.0.3"
   },
   "devEngines": {
     "packageManager": {
