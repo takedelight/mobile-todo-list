@@ -6,11 +6,21 @@ node_modules
 .pnp.js
 
 # Local env files
-.env
-.env.local
-.env.development.local
-.env.test.local
-.env.production.local
+.env*
+!.env.example
+!.env.*.example
+.env.keys
+
+# Local SQLite databases (better-auth / drizzle-kit dev data)
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
 
 # Testing
 coverage
@@ -32,7 +42,13 @@ dist
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+*.log
+
+# TypeScript
+*.tsbuildinfo
 
 # Misc
 .DS_Store
+Thumbs.db
+Desktop.ini
 *.pem
