@@ -1,14 +1,13 @@
 import "./global.css";
 import { Stack } from "expo-router";
-import { HeroUINativeProvider } from "heroui-native";
-import { GestureHandlerRootView } from "react-native-gesture-handler";
+import { StatusBar } from "expo-status-bar";
+import { View } from "react-native";
 
 export default function RootLayout() {
   return (
-    <GestureHandlerRootView style={{ flex: 1 }}>
-      <HeroUINativeProvider>
-        <Stack />
-      </HeroUINativeProvider>
-    </GestureHandlerRootView>
+    <View style={{ flex: 1 }}>
+      <StatusBar />
+      <Stack screenOptions={{ headerShown: false }} />
+    </View>
   );
 }
