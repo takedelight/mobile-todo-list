@@ -37,6 +37,11 @@ out/
 build
 dist
 
+# Expo
+.expo/
+expo-env.d.ts
+web-build/
+
 
 # Debug
 npm-debug.log*
