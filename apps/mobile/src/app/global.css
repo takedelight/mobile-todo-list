@@ -1,4 +1,47 @@
 @import "tailwindcss";
 @import "uniwind";
-
 @import "heroui-native/styles";
+
+@theme {
+  --font-normal: "Poppins-Regular";
+  --font-medium: "Poppins-Medium";
+  --font-semibold: "Poppins-SemiBold";
+  --font-bold: "Poppins-SemiBold";
+
+  --color-signin-primary: #0560fd;
+  --color-signin-field: #f6f6f6;
+  --color-signin-hint: #969696;
+  --color-signin-ink: #000000;
+}
+
+@layer theme {
+  @variant light {
+    --background: #ffffff;
+    --foreground: #000000;
+    --accent: #0560fd;
+    --accent-foreground: #ffffff;
+    --default-foreground: #000000;
+    --field-background: #f6f6f6;
+    --field-foreground: #000000;
+    --field-placeholder: #969696;
+    --field-border: transparent;
+    --field-radius: 5px;
+    --border: #0560fd;
+    --link: #0560fd;
+  }
+
+  @variant dark {
+    --background: #ffffff;
+    --foreground: #000000;
+    --accent: #0560fd;
+    --accent-foreground: #ffffff;
+    --default-foreground: #000000;
+    --field-background: #f6f6f6;
+    --field-foreground: #000000;
+    --field-placeholder: #969696;
+    --field-border: transparent;
+    --field-radius: 5px;
+    --border: #0560fd;
+    --link: #0560fd;
+  }
+}
